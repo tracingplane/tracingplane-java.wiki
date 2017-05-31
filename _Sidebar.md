@@ -6,6 +6,8 @@
 
 #### Tutorials
 
+* [Instrumentation (1)](https://github.com/tracingplane/tracingplane-java/wiki/Tutorial:-Instrumentation-(1))
+
 #### Research Overview
 
 #### Development

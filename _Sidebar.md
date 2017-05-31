@@ -11,6 +11,7 @@
 #### Baggage Definition Language (BDL)
 
 * [Overview](https://github.com/tracingplane/tracingplane-java/wiki/Baggage-Definition-Language-(BDL)-Overview)
+* [Configuring Bags](https://github.com/tracingplane/tracingplane-java/wiki/Configuring-Bags)
 
 #### Research Overview
 

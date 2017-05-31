@@ -52,7 +52,9 @@ Add the following dependency to your `pom.xml`
 
 #### Using a distribution JAR
 
-In the `dist/tracingplane/target` folder you will find `tracingplane-1.0-jar-with-dependencies.jar`, which includes the Tracing Plane code plus dependency libraries.
+In the `dist/tracingplane/target` folder you will find `tracingplane-1.0.jar`, along with all of the dependency JARs in `dist/tracingplane/target/lib`.
+
+Alternatively, `tracingplane-1.0-jar-with-dependencies.jar` in `dist/tracingplane/target` includes all dependencies within the JAR.
 
 #### Custom Builds
 

@@ -46,6 +46,15 @@ This dependency is necessary if you're using BDL.  However, if you are only prop
 		<version>1.0</version>
 	</dependency>
 
+Finally, if you wish to interact with nested baggage contexts (ie, the baggage protocol) but again, do not wish to use BDL, you can switch to a baggage protocol context:
+
+	<dependency>
+		<groupId>brown.tracingplane</groupId>
+		<artifactId>baggageprotocol-baggagecontext</artifactId>
+		<version>1.0</version>
+	</dependency>
+
+
 Typical usage of the Tracing Plane is to configure a process-wide baggage context provider and invoke its methods using a static API:
 
 	<dependency>
@@ -62,9 +71,15 @@ To set it to the atom-only Baggage Context:
 
     baggage.provider = "brown.tracingplane.impl.AtomContextProviderFactory"
 
+To set it to the baggage protocol's nested Baggage Context:
+
+    baggage.provider = "brown.tracingplane.impl.NestedBaggageContextProviderFactory"
+
 To disable it entirely, and use empty Baggage Contexts:
 
     baggage.provider = "brown.tracingplane.impl.NoOpBaggageContextProviderFactory"
+
+**Note:** all of the above baggage contexts, with the exception of the no-op context, are interoperable between processes.  That is, the BDL context uses the baggage protocol, which represents data using atoms.  Changing baggage providers is simply available as an option to use a smaller footprint if the full features aren't necessary.
 
 ### Examples
 

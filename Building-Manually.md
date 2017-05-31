@@ -37,3 +37,23 @@ If the build succeeded, you should see something like the following:
 	[INFO] Final Memory: 98M/1045M
 
 If you see an unexpected error message while building, please post to the [tracing-plane Google Group](https://groups.google.com/forum/#!forum/tracing-plane)
+
+After building, you can do any of the following:
+
+#### Using in a Maven Project
+
+Add the following dependency to your `pom.xml`
+
+	<dependency>
+		<groupId>brown.tracingplane</groupId>
+		<artifactId>tracingplane</artifactId>
+		<version>1.0</version>
+	</dependency>
+
+#### Using a distribution JAR
+
+In the `dist/tracingplane/target` folder you will find `tracingplane-1.0-jar-with-dependencies.jar`, which includes the Tracing Plane code plus dependency libraries.
+
+#### Custom Builds
+
+See [Custom Builds](https://github.com/tracingplane/tracingplane-java/wiki/Custom-Builds) for information on the different build options that are available.

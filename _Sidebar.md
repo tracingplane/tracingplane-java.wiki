@@ -5,6 +5,8 @@
 
 #### Tutorials
 
+* [Configuration](https://github.com/tracingplane/tracingplane-java/wiki/Configuration)
+
 #### Research Overview
 
 #### Development

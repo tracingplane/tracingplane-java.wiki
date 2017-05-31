@@ -15,3 +15,5 @@ Then add the following dependency:
 		<artifactId>tracingplane</artifactId>
 		<version>1.0</version>
 	</dependency>
+
+When you build your project, it will pull in the tracing plane dependencies from GitHub

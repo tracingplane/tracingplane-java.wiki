@@ -7,7 +7,7 @@ The Tracing Plane's Java dependencies are listed in the `dependencyManagement` s
 
 These dependencies are included in any Tracing Plane distribution JARs.
 
-## How is the project Licensed?
+## <a name="license"></a>How is the project Licensed?
 
 The Tracing Plane is licensed under the [BSD 3-clause "New" or "Revised" License](https://github.com/tracingplane/tracingplane-java/blob/master/LICENSE).<br>
 See [What dependencies does the Tracing Plane have?](#dependencies) for information on licenses for dependent libraries

@@ -23,6 +23,7 @@
 
 #### Other
 
+* [Javadoc](https://tracingplane.github.io/tracingplane-java/doc/)
 * [Configuration](https://github.com/tracingplane/tracingplane-java/wiki/Configuration)
 * [FAQ](https://github.com/tracingplane/tracingplane-java/wiki/FAQ)
 * [Contact Us](https://github.com/tracingplane/tracingplane-java/wiki/Contact-Us)

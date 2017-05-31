@@ -1,5 +1,6 @@
-The default Tracing Plane distribution includes all optional components and static APIs
+### Default Distribution
 
+The default Tracing Plane distribution includes all optional components and static APIs, and configures the default Baggage Context and Transit Layer implementations.
 
 	<dependency>
 		<groupId>brown.tracingplane</groupId>
@@ -63,4 +64,51 @@ To set it to the atom-only Baggage Context:
 
 To disable it entirely, and use empty Baggage Contexts:
 
+    baggage.provider = "brown.tracingplane.impl.NoOpBaggageContextProviderFactory"
+
+### Examples
+
+#### Lightweight Propagation
+
+Suppose you want to skip using BDL entirely, but still propagate atoms, and still use the static APIs.  You would include the following:
+
+	<dependency>
+		<groupId>brown.tracingplane</groupId>
+		<artifactId>atomlayer-baggagecontext</artifactId>
+		<version>1.0</version>
+	</dependency>
+	<dependency>
+		<groupId>brown.tracingplane</groupId>
+		<artifactId>baggagecontext-staticapi</artifactId>
+		<version>1.0</version>
+	</dependency>
+	<dependency>
+		<groupId>brown.tracingplane</groupId>
+		<artifactId>transitlayer</artifactId>
+		<version>1.0</version>
+	</dependency>
+
+You would also configure `baggage.provider` and `baggage.transit` as follows:
+
+    baggage.transit = "brown.tracingplane.impl.ThreadLocalTransitLayerFactory"
+    baggage.provider = "brown.tracingplane.impl.AtomContextProviderFactory"
+
+#### No-op Propagation / Instrumentation
+
+Suppose you are instrumenting your system and you don't need to propagate anything at the moment.  If you wanted to avoid the full dependency at this time, you would include:
+
+	<dependency>
+		<groupId>brown.tracingplane</groupId>
+		<artifactId>baggagecontext-staticapi</artifactId>
+		<version>1.0</version>
+	</dependency>
+	<dependency>
+		<groupId>brown.tracingplane</groupId>
+		<artifactId>transitlayer</artifactId>
+		<version>1.0</version>
+	</dependency>
+
+You would also configure `baggage.provider` and `baggage.transit` as follows:
+
+    baggage.transit = "brown.tracingplane.impl.NoOpTransitLayerFactory"
     baggage.provider = "brown.tracingplane.impl.NoOpBaggageContextProviderFactory"

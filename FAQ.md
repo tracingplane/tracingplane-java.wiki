@@ -1,8 +1,8 @@
 ## What languages do you support?
 
-The Tracing Plane is currently only implemented in Java.  This is not fundamental, it is just down to time and people power.
+Java
 
-The Tracing Plane is *designed* to be platform agnostic, and for Baggage Contexts to be able to pass between different systems written in different languages.
+This is not fundamental, it is just down to time and people power.  The Tracing Plane is *designed* to be **platform agnostic**, and for Baggage Contexts to be able to **pass between different systems written in different languages**.
 
 If you are interested in deploying the Tracing Plane to a currently unsupported language, please contact us on the [tracing-plane Google Group](https://groups.google.com/forum/#!forum/tracing-plane)!
 

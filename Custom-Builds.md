@@ -8,7 +8,7 @@ The default Tracing Plane distribution includes all optional components and stat
 		<version>1.0</version>
 	</dependency>
 
-Some parts of the Tracing Plane are customizable.
+However, in some cases you may not wish to use the defaults.  The Tracing Plane can be customized as follows.
 
 ### Transit Layer
 

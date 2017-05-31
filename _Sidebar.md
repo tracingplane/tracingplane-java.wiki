@@ -8,6 +8,10 @@
 
 * [Instrumentation (1)](https://github.com/tracingplane/tracingplane-java/wiki/Tutorial:-Instrumentation-(1))
 
+#### Baggage Definition Language (BDL)
+
+* [Overview](https://github.com/tracingplane/tracingplane-java/wiki/Baggage-Definition-Language-(BDL)-Overview)
+
 #### Research Overview
 
 #### Development

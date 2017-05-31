@@ -7,4 +7,4 @@ If you are using BDL, the `bag` key is used to configure the mapping of indices 
     bag.7 = "org.example.MyBaggageHandler"
     bag.15 = "org.example2.SecondBaggageHandler"
 
-See [BDL Overview](https://github.com/tracingplane/tracingplane-java/wiki/Baggage-Definition-Language-(BDL)-Overview) for more details.
+See [BDL - Configuring Bags](https://github.com/tracingplane/tracingplane-java/wiki/Configuring-Bags) for more details.
